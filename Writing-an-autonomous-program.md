@@ -1,12 +1,4 @@
-# Team BEAST Team Code
-
-Welcome!
-This is the main codebase for Team BEAST's programs. The programs are split accordingly:
-1) Anything with the name with TeleOp corresponds to a TeleOp program
-2) Anything with the name with Hardware involves configuration of the hardware
-3) All else is autonomous
-
-## Writing an Autonomous
+# Writing an Autonomous
 ### The setup
 To start an autonomous you'll need the following:
 

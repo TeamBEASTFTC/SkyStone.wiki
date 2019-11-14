@@ -4,6 +4,8 @@
 
 Hey all! Are you ready to give your robot some life?
 
+### Friendly Note
+
 In this guide, you'll go through the basics of writing a TeleOp program - a TeleOp program is the program which is run which allows for the drivers to control the robot using the gamepads.
 
 **For this guide, it will be assumed you already have the HardwareSetup class (our Hardware class) as part of your package**
@@ -15,6 +17,8 @@ If you have not, feel free to copy it from the teamcode folder, note:
 (The mapping is the connecting of the variables from the phone configuration (of which port has what motors/servo etc.) with the variable for the program to use).
 
 If you all pass that step, let's begin!
+
+## Choppy's TeleOp skeleton 
 
 ```
 @TeleOp(name = "ChoppyTeleOp", group = "Linear Opmode")

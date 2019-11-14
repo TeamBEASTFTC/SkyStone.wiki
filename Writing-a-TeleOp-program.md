@@ -1,5 +1,7 @@
 # Writing your first basic TeleOp program!
 
+
+
 Hey all! Are you ready to give your robot some life?
 
 In this guide, you'll go through the basics of writing a TeleOp program - a TeleOp program is the program which is run which allows for the drivers to control the robot using the gamepads.
@@ -45,7 +47,7 @@ public class ChoppyTeleOp extends LinearOpMode {
 
 Phew that's a lot! That's a basic structure or outer shell of what a TeleOp program can look like. You can also do without the runtime - but that's something we've added for niceties (you can cope, don't worry, I believe in you!).
 
-## breaking down the shell
+## Breaking down the shell
 
 Now let's break it down and build on it to get the robot moving (yeah, I know...it doesn't even move yet!)
 
@@ -75,8 +77,10 @@ We do that above too, check it out! Once it is reset, it will start counting... 
 
 This is the magical line that will save you headaches if you wanna use the timer. It will convert the time into a String format (a format of general text that is not a number or code). This way you can use it with telemetry, check that out too:
 
-```telemetry.addData("Status", "Run Time: " + runtime.toString());
-telemetry.update();```
+```
+telemetry.addData("Status", "Run Time: " + runtime.toString());
+telemetry.update(); 
+```
 
 
 ***
@@ -141,7 +145,7 @@ One thing you may notice, there are two gamepads! And guess how you can refer to
 
 Pretty obvious no?? :)
 
-**Note: these are not configured within the hardawre class, so you do not need to do `choppy.gamepad1`***
+**Note: these are not configured within the hardawre class, so you do _not_ need to do `choppy.gamepad1`***
 
  Now to access the corresponding buttons you just say (using gamepad1 as an example, but this is the same for gamepad 2):
 
@@ -180,6 +184,7 @@ Simply add `_y` or `_x` to which joystick you are using. Eg.
 `gamepad1.stick_left_y` 
 
 This would return the y value of gamepad1's left joystick. Pretty cool hey! 
+
 **Note: the values from the joysticks are flipped, so positive is negative and negative is positive. So just remember to put a negative sign in front of it if you are using the joystick.**
 
 eg.
@@ -187,7 +192,7 @@ eg.
 `-gamepad1.stick_left_x`
 
 
-For a full list of all the commands and what they return, check out [http://ftckey.com/apis/ftc/com/qualcomm/robotcore/hardware/Gamepad.html](FTC's official docs)
+For a full list of all the commands and what they return, make sure to check out [FTC's official docs](http://ftckey.com/apis/ftc/com/qualcomm/robotcore/hardware/Gamepad.html).
 
 ***
 

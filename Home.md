@@ -9,6 +9,12 @@ If you are copying our Hardware class, you will have to change the mapping for y
 
 (The mapping is the connecting of the variables from the phone configuration (of which port has what motors/servo etc.) with the variable for the program to use).
 
+Oh and... our robot's name is **Choppy**.
+
+### Enjoy!
+
+***
+
 # 1. Autonomous
 [Writing your first autonomous](https://github.com/TeamBEASTFTC/SkyStone/wiki/Writing-an-autonomous-program)
 

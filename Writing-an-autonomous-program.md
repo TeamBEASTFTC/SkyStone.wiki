@@ -61,7 +61,7 @@ Think of it like you have an infinite amount of toolboxes. You say "hey I want a
 
 Within this toolbox there's a lot of tools! Duh...
 
-To use these tools ou need to say choppy.toolName. This is like first saying, "I want that toolbox and then I want to use that tool."
+To use these tools you need to say choppy.toolName. This is like first saying, "I want that toolbox and then I want to use that tool."
 
 However, these "tools" will require information from you, think of it like giving the tool the batteries it needs to run.
 

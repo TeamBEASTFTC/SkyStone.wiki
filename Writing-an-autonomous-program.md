@@ -18,14 +18,14 @@ To start an autonomous you'll need the following:
 
 public class fileName extends LinearOpMode {
 
-`
+
 
     HardwareSetup choppy = new HardwareSetup();
     @Override
     public void runOpMode() {
 
 
-        robot.init(hardwareMap, telemetry, true);
+        choppy.init(hardwareMap, telemetry, true, false);
         waitForStart();
         choppy.telementryLineMessage("Success we can call functions");
         sleep(1000);
